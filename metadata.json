@@ -1,0 +1,6 @@
+{
+  "name": "ROADGUARD 360",
+  "description": "Predictive vehicle conflict detection and real-time voice alert prototype for mobile phones and in-car displays, developed by Team LIFELINK.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
